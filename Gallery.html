@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Multimedia gallery, photo archives, campus memories and video collection of Muhammad Ilham Muiz.">
+    <meta name="keywords" content="Gallery, Photos, Videos, Multimedia, Campus Life">
+    <meta name="author" content="Muhammad Ilham Muiz Bin Supian Hadi">
+
+    <title>Gallery - Muhammad Ilham Muiz Personal Website</title>
+
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="page-gallery" id="top">
+<a class="skip-link" href="#mainContent">Skip to main content</a>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="w3-row">
+
+            <div class="w3-col m8 s12">
+
+                <h1 class="w3-xxlarge w3-margin-none">
+                    <b>MULTIMEDIA GALLERY</b>
+                </h1>
+
+                <p style="color:#bee9e8;">
+                    Campus Memories, Photography Archives & Multimedia Collection
+                </p>
+
+            </div>
+
+            <div class="w3-col m4 s12 w3-right-align">
+
+                <span class="w3-small" style="color:#bee9e8;">
+                    System Clock:
+                </span>
+
+                <br>
+
+                <div id="liveClock" class="clock-display">
+                    00:00:00 AM
+                </div>
+
+                <div id="liveDate" class="w3-small"
+                     style="color:#bee9e8; margin-top:5px;">
+                    Date: Loading...
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- NAVIGATION BAR -->
+
+    <nav class="main-nav">
+
+        <a href="Homepage.html">Home</a>
+        <a href="Biodata.html">Biodata</a>
+        <a href="Experience.html">Experience</a>
+        <a href="Education.html">Education</a>
+        <a href="Family.html">Family</a>
+        <a href="Gallery.html" class="active"><b>Gallery</b></a>
+
+    </nav>
+
+  <!-- Background music -->
+  <div class="music-bar" aria-label="Background music">
+    <div class="music-title"><span aria-hidden="true">♫</span> <span>Background music</span></div>
+    <audio id="backgroundMusic" controls loop preload="metadata">
+      <source src="nona .mp3" type="audio/mpeg">
+      Your browser does not support audio.
+    </audio>
+    <span id="musicStatus" class="music-status" aria-live="polite">Press play to listen.</span>
+  </div>
+
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-wrapper" id="mainContent">
+
+
+        <!-- INTRODUCTION -->
+
+        <section class="w3-padding-16">
+
+            <h2 style="color:#1b4965;">
+                Welcome to My Gallery
+            </h2>
+
+            <p class="section-description">A few memories from my student life and personal journey.</p>
+
+        </section>
+
+
+        <!-- PHOTO SLIDESHOW -->
+
+        <section class="w3-padding-16">
+
+            <h3 class="section-title">
+                01. Photo Slideshow
+            </h3>
+
+            <p class="section-description">Use the arrows to browse or start the slideshow.</p>
+
+            <div class="slideshow-container">
+
+                <div class="mySlide">
+                    <img src="pubg.jpeg" alt="Campus Memory 1">
+                    <div class="slide-caption">
+                        Photo 1: Campus Memories
+                    </div>
+                </div>
+
+                <div class="mySlide">
+                    <img src="boba.jpeg" alt="Campus Memory 2">
+                    <div class="slide-caption">
+                        Photo 2: Special Moments
+                    </div>
+                </div>
+
+                <div class="mySlide">
+                    <img src="hiking.jpg" alt="Campus Memory 3">
+                    <div class="slide-caption">
+                        Photo 3: Memories 
+                    </div>
+                </div>
+
+                <div class="mySlide">
+                    <img src="ganu2.jpg" alt="Campus Memory 4">
+                    <div class="slide-caption">
+                        Photo 4: Unforgettable Memories
+                    </div>
+                </div>
+
+                <button class="slide-button prev" onclick="plusSlides(-1)">
+                    &#10094;
+                </button>
+
+                <button class="slide-button next" onclick="plusSlides(1)">
+                    &#10095;
+                </button>
+
+            </div>
+
+            <div class="w3-center w3-margin-top">
+
+                <button class="auto-button" id="autoSlideBtn"
+                        onclick="toggleAutoSlideshow()">
+                    Start Auto Play
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PHOTO GALLERY -->
+
+        <section class="w3-padding-16">
+
+            <h3 class="section-title">
+                02. My Photo Collection
+            </h3>
+
+            <p class="section-description">Click a photo to enlarge it.</p>
+
+
+            <div class="filter-controls" data-filter-group="photos" aria-label="Filter photos"><button type="button" data-filter="all" aria-pressed="true">All photos</button><button type="button" data-filter="sports" aria-pressed="false">Sports</button><button type="button" data-filter="memories" aria-pressed="false">Other memories</button></div>
+<div class="photo-grid">
+
+                <div class="photo-card" data-group="photos" data-category="memories">
+                    <img src="pubg.jpeg" alt="Campus Memories"
+                         class="gallery-thumb"
+                         onclick="openModalView(this.src)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModalView(this.src);}">
+                    <div class="photo-caption">Campus Memories</div>
+                </div>
+
+                <div class="photo-card" data-group="photos" data-category="memories">
+                    <img src="boba.jpeg" alt="Special Moments"
+                         class="gallery-thumb"
+                         onclick="openModalView(this.src)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModalView(this.src);}">
+                    <div class="photo-caption">Special Moments</div>
+                </div>
+
+                <div class="photo-card" data-group="photos" data-category="memories">
+                    <img src="ganu2.jpg" alt="My Activities"
+                         class="gallery-thumb"
+                         onclick="openModalView(this.src)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModalView(this.src);}">
+                    <div class="photo-caption">My Activities</div>
+                </div>
+
+                <div class="photo-card" data-group="photos" data-category="memories">
+                    <img src="hiking.jpg" alt="Memorable Events"
+                         class="gallery-thumb"
+                         onclick="openModalView(this.src)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModalView(this.src);}">
+                    <div class="photo-caption">Memorable Events</div>
+                </div>
+
+                <div class="photo-card" data-group="photos" data-category="memories">
+                    <img src="ganu.jpg" alt="Ganu's Day"
+                         class="gallery-thumb"
+                         onclick="openModalView(this.src)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModalView(this.src);}">
+                    <div class="photo-caption">Ganu's Day</div>
+                </div>
+
+                <div class="photo-card" data-group="photos" data-category="sports">
+                    <img src="handb2.jpg" alt="Sports Activities"
+                         class="gallery-thumb"
+                         onclick="openModalView(this.src)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModalView(this.src);}">
+                    <div class="photo-caption">Sports Activities</div>
+                </div>
+
+                <div class="photo-card" data-group="photos" data-category="memories">
+                    <img src="part.jpg" alt="My Journey"
+                         class="gallery-thumb"
+                         onclick="openModalView(this.src)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModalView(this.src);}">
+                    <div class="photo-caption">My Journey</div>
+                </div>
+
+                <div class="photo-card" data-group="photos" data-category="memories">
+                    <img src="fam1.jpg" alt="Unforgettable Moments"
+                         class="gallery-thumb"
+                         onclick="openModalView(this.src)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModalView(this.src);}">
+                    <div class="photo-caption">Unforgettable Moments</div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- VIDEO MEMORIES -->
+
+        <section class="w3-padding-16">
+
+            <h3 class="section-title">
+                03. Video Memories
+            </h3>
+
+            <p class="section-description">Selected video memories.</p>
+
+
+            <div class="video-grid">
+
+                <div class="video-card">
+
+                    <video controls preload="metadata">
+                        <source src="johor.mp4" type="video/mp4">
+                        Your browser does not support video playback.
+                    </video>
+
+                    <h4>Video Memory 01</h4>
+
+                    <p>Memories at Tournament</p>
+
+                </div>
+
+
+                <div class="video-card">
+
+                    <video controls preload="metadata">
+                        <source src="sav2.mp4" type="video/mp4">
+                        Your browser does not support video playback.
+                    </video>
+
+                    <h4>Video Memory 02</h4>
+
+                    <p>Activities and Experiences</p>
+
+                </div>
+
+
+                <div class="video-card">
+
+                    <video controls preload="metadata">
+                        <source src="raya.mp4" type="video/mp4">
+                        Your browser does not support video playback.
+                    </video>
+
+                    <h4>Video Memory 03</h4>
+
+                    <p>Special Moments and Events</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- IMAGE LIGHTBOX -->
+
+    <div id="imageModal" class="image-modal"
+         onclick="closeModalView()">
+
+        <span class="modal-close">&times;</span>
+
+        <img id="modalImg" src="" alt="Enlarged Gallery Image">
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 Muhammad Ilham Muiz Bin Supian Hadi.
+            All Rights Reserved.
+        </p>
+
+        <p style="margin-top:10px;">
+
+            <a href="#top">↑ Back to Top</a>
+            &nbsp; | &nbsp;
+            <a href="Family.html">← Previous: Family</a>
+            &nbsp; | &nbsp;
+            <a href="Homepage.html">Return to Home</a>
+
+        </p>
+
+    <p class="site-meta"><a href="Sitemap.html">Site Map &amp; Search</a> · <button type="button" class="text-toggle" aria-pressed="false">Text-only view</button></p>
+<p class="site-meta">Created: 2026 · Updated: <time datetime="2026-12-05">5 December 2026</time></p>
+</footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        /* LIVE CLOCK AND DATE */
+
+        function updateClock() {
+
+            const now = new Date();
+
+            let hours = now.getHours();
+            let minutes = now.getMinutes();
+            let seconds = now.getSeconds();
+
+            const ampm = hours >= 12 ? "PM" : "AM";
+
+            hours = hours % 12;
+            hours = hours ? hours : 12;
+
+            hours = String(hours).padStart(2, "0");
+            minutes = String(minutes).padStart(2, "0");
+            seconds = String(seconds).padStart(2, "0");
+
+            document.getElementById("liveClock").textContent =
+                hours + ":" + minutes + ":" + seconds + " " + ampm;
+
+            const dateString = now.toLocaleDateString("en-GB", {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+
+            document.getElementById("liveDate").textContent =
+                "Date: " + dateString;
+
+        }
+
+        setInterval(updateClock, 1000);
+        updateClock();
+
+
+        /* SLIDESHOW */
+
+        let slideIndex = 1;
+        let autoSlideTimer = null;
+
+        function showSlides(n) {
+
+            const slides = document.getElementsByClassName("mySlide");
+
+            if (n > slides.length) {
+                slideIndex = 1;
+            }
+
+            if (n < 1) {
+                slideIndex = slides.length;
+            }
+
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+
+            slides[slideIndex - 1].style.display = "block";
+
+        }
+
+        function plusSlides(n) {
+
+            showSlides(slideIndex += n);
+
+        }
+
+        function toggleAutoSlideshow() {
+
+            const btn = document.getElementById("autoSlideBtn");
+
+            if (autoSlideTimer) {
+
+                clearInterval(autoSlideTimer);
+                autoSlideTimer = null;
+
+                btn.textContent = "Start Auto Play";
+
+            } else {
+
+                autoSlideTimer = setInterval(function() {
+                    plusSlides(1);
+                }, 3000);
+
+                btn.textContent = "Pause Auto Play";
+
+            }
+
+        }
+
+        showSlides(slideIndex);
+
+
+        /* IMAGE LIGHTBOX */
+
+        function openModalView(imgSrc) {
+
+            const modal = document.getElementById("imageModal");
+
+            document.getElementById("modalImg").src = imgSrc;
+
+            modal.style.display = "flex";
+
+        }
+
+        function closeModalView() {
+
+            document.getElementById("imageModal").style.display = "none";
+
+        }
+
+        /* PREVENT CLICKING IMAGE FROM CLOSING MODAL */
+
+        document.getElementById("modalImg").addEventListener("click", function(event) {
+            event.stopPropagation();
+        });
+
+        /* CLOSE MODAL WITH ESCAPE KEY */
+
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "Escape") {
+                closeModalView();
+            }
+
+        });
+
+    </script>
+
+  <script src="music.js"></script>
+<script src="site.js"></script>
+</body>
+
+</html> 
